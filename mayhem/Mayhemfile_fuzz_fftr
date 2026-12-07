@@ -1,0 +1,7 @@
+project: savantenvs/kissfft
+target: fuzz_fftr
+
+cmds:
+  - cmd: /mayhem/fuzz_fftr
+    libfuzzer: true
+    timeout: 5
